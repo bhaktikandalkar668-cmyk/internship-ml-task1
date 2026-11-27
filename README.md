@@ -1,5 +1,5 @@
 Task 1: Data exploration and preprocessing
-Objective: to explore a dataset, handling missing values, end=code categorical variables and prepare feature for machine learning.
+Objective: to explore a dataset, handling missing values, encode categorical variables and prepare feature for machine learning.
 Dataset: Titanic Dataset (Kaggle)
 Technologies Used: Python, Pandas, Numpy, Matplotlib, Seaborn, Scikit-learn, Google colab
 Work performed:
